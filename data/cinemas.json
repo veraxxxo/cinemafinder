@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T09:37:42.199Z",
+ "updated": "2026-12-25T19:25:34.667Z",
  "source": "data/cinemas-seed.csv + OpenStreetMap (Overpass) + Nominatim",
- "count": 161,
+ "count": 162,
  "seedTotal": 76,
  "unresolved": [
   "КАРО 6 Киргизия",
@@ -46,17 +46,6 @@
    "osmName": "Алмаз Синема Алтуфьевский"
   },
   {
-   "id": "n777439407",
-   "name": "Алмаз Синема Мытищи",
-   "brand": "",
-   "lat": 55.916547,
-   "lon": 37.758916,
-   "address": "Шараповский проезд, 2",
-   "website": "https://almazcinema.ru/",
-   "phone": "+7 495 6425690",
-   "source": "osm"
-  },
-  {
    "id": "n1066348417",
    "name": "Алмаз Синема Перловка",
    "brand": "",
@@ -65,6 +54,17 @@
    "address": "улица Селезнёва, 33",
    "website": "https://almazcinema.ru/",
    "phone": "+7 495 7448569",
+   "source": "osm"
+  },
+  {
+   "id": "n2661667231",
+   "name": "атлантис кино",
+   "brand": "",
+   "lat": 55.582876,
+   "lon": 37.594957,
+   "address": "",
+   "website": "https://atlantis-kino.ru/",
+   "phone": "",
    "source": "osm"
   },
   {
@@ -129,17 +129,6 @@
    "address": "",
    "website": "https://zigzag.wikicinema.ru",
    "phone": "+7 499 2903709",
-   "source": "osm"
-  },
-  {
-   "id": "n1012869269",
-   "name": "Волгоград",
-   "brand": "",
-   "lat": 55.706364,
-   "lon": 37.819288,
-   "address": "",
-   "website": "https://centerfilm.ru/",
-   "phone": "",
    "source": "osm"
   },
   {
@@ -411,7 +400,7 @@
    "lat": 56.009059,
    "lon": 37.202867,
    "address": "",
-   "website": "https://vk.com/kinematografclub",
+   "website": "",
    "phone": "+7 915 3153499",
    "source": "osm"
   },
@@ -474,10 +463,10 @@
    "id": "n3824759924",
    "name": "Киноквартал",
    "brand": "",
-   "lat": 55.607609,
-   "lon": 37.531918,
-   "address": "",
-   "website": "",
+   "lat": 55.607341,
+   "lon": 37.531812,
+   "address": "Новоясеневский проспект, 7",
+   "website": "https://vkinokvartal.ru",
    "phone": "",
    "source": "osm"
   },
@@ -630,8 +619,8 @@
    "id": "n11096369799",
    "name": "Кинопаркинг «Депо Три вокзала»",
    "brand": "",
-   "lat": 55.774028,
-   "lon": 37.662679,
+   "lat": 55.774063,
+   "lon": 37.662709,
    "address": "",
    "website": "https://kinoteatr.ru/depo-cinemapark/#",
    "phone": "",
@@ -673,8 +662,8 @@
    "id": "w440661733",
    "name": "Кинотеатр-лекторий",
    "brand": "",
-   "lat": 55.835636,
-   "lon": 37.627955,
+   "lat": 55.835642,
+   "lon": 37.627966,
    "address": "",
    "website": "https://znanie.vdnh.ru/",
    "phone": "",
@@ -703,17 +692,6 @@
    "source": "osm"
   },
   {
-   "id": "n2661667231",
-   "name": "Космик",
-   "brand": "",
-   "lat": 55.582876,
-   "lon": 37.594957,
-   "address": "",
-   "website": "",
-   "phone": "",
-   "source": "osm"
-  },
-  {
    "id": "n350421302",
    "name": "Костино",
    "brand": "",
@@ -728,8 +706,8 @@
    "id": "n440956477",
    "name": "Кронверк-Синема Облака",
    "brand": "",
-   "lat": 55.611752,
-   "lon": 37.732152,
+   "lat": 55.611746,
+   "lon": 37.732069,
    "address": "",
    "website": "http://www.kronverkcinema.ru/",
    "phone": "",
@@ -750,8 +728,8 @@
    "id": "w35014609",
    "name": "Ленинград",
    "brand": "",
-   "lat": 55.798861,
-   "lon": 37.513248,
+   "lat": 55.798841,
+   "lon": 37.513288,
    "address": "Новопесчаная улица, 12",
    "website": "",
    "phone": "",
@@ -1076,6 +1054,17 @@
    "osmName": "Москино Юность"
   },
   {
+   "id": "n13178370727",
+   "name": "Москинопарк",
+   "brand": "",
+   "lat": 55.41829,
+   "lon": 37.260169,
+   "address": "",
+   "website": "",
+   "phone": "",
+   "source": "osm"
+  },
+  {
    "id": "n5812677558",
    "name": "Московское кино",
    "brand": "",
@@ -1087,11 +1076,11 @@
    "source": "osm"
   },
   {
-   "id": "w355094030",
+   "id": "n14096865513",
    "name": "Музеон",
    "brand": "",
-   "lat": 55.737256,
-   "lon": 37.609888,
+   "lat": 55.737263,
+   "lon": 37.609887,
    "address": "",
    "website": "",
    "phone": "",
@@ -1464,6 +1453,17 @@
    "source": "osm"
   },
   {
+   "id": "n14248528101",
+   "name": "СинемаПарк",
+   "brand": "",
+   "lat": 55.999877,
+   "lon": 37.258243,
+   "address": "",
+   "website": "http://kinoteatr.ru",
+   "phone": "",
+   "source": "osm"
+  },
+  {
    "id": "w163191671",
    "name": "Таллин",
    "brand": "",
@@ -1642,6 +1642,17 @@
    "source": "osm"
   },
   {
+   "id": "n13935192537",
+   "name": "Cinema Park",
+   "brand": "",
+   "lat": 55.719939,
+   "lon": 37.525061,
+   "address": "",
+   "website": "",
+   "phone": "",
+   "source": "osm"
+  },
+  {
    "id": "n5167718225",
    "name": "CityStars Звездный",
    "brand": "",
@@ -1741,14 +1752,14 @@
    "source": "osm"
   },
   {
-   "id": "n2339827425",
-   "name": "Mori cinema",
+   "id": "n4239988389",
+   "name": "Mori cinema Кунцево",
    "brand": "",
-   "lat": 55.81876,
-   "lon": 37.347599,
+   "lat": 55.738606,
+   "lon": 37.409711,
    "address": "",
-   "website": "http://www.mori-cinema.ru",
-   "phone": "+7 800 5555999",
+   "website": "https://mori-cinema.ru/cinema_detail/78049_mori_sinema/",
+   "phone": "",
    "source": "osm"
   },
   {
